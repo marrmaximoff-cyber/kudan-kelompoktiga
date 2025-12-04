@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kudan — Luxury Nail Lacquer</title>
+  <meta name="description" content="Kudan — Luxury classic nail lacquer. Long-lasting, high-pigment, elegant shades.">
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">Kudan</a>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#product" class="nav-link">Product</a></li>
+          <li><a href="#about" class="nav-link">About Brand</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="menuToggle" class="menu-toggle" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Elegance in Every Brush</h1>
+          <p class="tagline">Kudan — classic luxury nail lacquer. Timeless shades, exquisite finish.</p>
+          <a href="#product" class="btn btn-primary">Discover the Collection</a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <img src="WhatsApp Image 2025-12-04 at 14.29.50.jpeg" alt="Kudan bottle" class="hero-img" />
+        </div>
+      </div>
+    </section>
+g
+    <!-- Embedded video section (moved from video.html) -->
+    <section id="video" class="video-section">
+      <div class="container">
+        <div class="video-inner">
+          <h2 id="videoHeading">Watch the Kudan Ad</h2>
+          <p style="color:var(--muted);margin-top:0.25rem;margin-bottom:1.5rem;">A short film highlighting application, finish, and the confidence behind every shade.</p>
+
+          <div class="video-wrap" style="display:flex;justify-content:center;margin-bottom:1.5rem;">
+            <video id="pageVideo" class="ad-video" controls playsinline poster="assets/video-poster.jpg" style="width:100%;max-width:780px;aspect-ratio:16/9;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,0.45);">
+              <source src="WhatsApp Video 2025-12-04 at 14.40.30.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+          <p style="color:var(--muted);font-size:0.95rem;">The film focuses on the ritual of applying Kudan: from first stroke to final shine. Shot to emphasize texture and color, it showcases how each shade complements everyday confidence.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCT -->
+    <section id="product" class="product-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Product — The Kudan Collection</h2>
+          <p class="muted">High pigment, long wear, premium finish.</p>
+        </div>
+
+        <div class="product-grid">
+          <div class="product-gallery">
+            <div class="product-row">
+              <div class="product-card product-item" tabindex="0" data-product='{"name":"Maroon Reverie","img":"assets/maroon.jpg","desc":"Deep wine maroon with luminous sheen.","color":"#6A1F33","colorName":"Maroon","price":"Rp 1.499.000"}'>
+                <img src="WhatsApp Image 2025-12-04 at 08.28.12 (1).jpeg" alt="Maroon Reverie" class="product-thumb" />
+                <h4>Maroon Reverie</h4>
+                <div class="swatch maroon" title="Maroon Reverie"></div>
+                <p class="muted-small">Deep wine maroon with luminous sheen.</p>
+                <span class="product-price">Rp 15.000</span>
+              </div>
+              <div class="product-card product-item" tabindex="0" data-product='{"name":"Midnight Soft Pink","img":"assets/black.jpg","desc":"Classic Soft Pink for bold statement.","color":"#F5D6DA","colorName":"Soft Pink","price":"Rp 1.200.000"}'>
+                <img src="WhatsApp Image 2025-12-04 at 08.28.12.jpeg" alt="Soft Pink" class="product-thumb" />
+                <h4>Midnight Soft Pink</h4>
+                <div class="swatch soft-pink" title="Soft Pink"></div>
+                <p class="muted-small">Classic Soft Pink for bold statement.</p>
+                <span class="product-price">Rp 15.000</span>
+              </div>
+              <div class="product-card product-item" tabindex="0" data-product='{"name":"Broken Nude Accent","img":"assets/gold.jpg","desc":"Broken Nude accent for luxury highlight.","color":"#CBB7A9","colorName":"Broken Nude","price":"Rp 1.749.000"}'>
+                <img src="WhatsApp Image 2025-12-04 at 08.28.13.jpeg" alt="Broken Nude" class="product-thumb" />
+                <h4>Broken Nude Accent</h4>
+                <div class="swatch broken-nude" title="Broken Nude"></div>
+                <p class="muted-small">Broken Nude accent for luxury highlight.</p>
+                <span class="product-price">Rp 15.000</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA removed (video now embedded below) -->
+        <!-- Modal for product detail -->
+        <div id="productModal" class="product-modal" aria-hidden="true" tabindex="-1">
+          <div class="modal-content" role="dialog" aria-modal="true">
+            <button class="modal-close" aria-label="Tutup">&times;</button>
+            <img class="modal-img" src="" alt="" />
+            <h3 class="modal-title"></h3>
+            <div class="modal-color"></div>
+            <p class="modal-desc"></p>
+            <span class="modal-price"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="about-inner">
+          <div>
+            <h2>About Kudan</h2>
+            <p>Kudan was crafted to bring classic, refined elegance to everyday beauty rituals. Inspired by haute couture and artisanal polish-making, each shade is blended for depth, wear, and luminous finish.</p>
+            <p class="muted">We believe in subtle luxury — quality ingredients, considered packaging, and a story behind every shade.</p>
+          </div>
+          <div>
+            <blockquote class="brand-quote">"Where Beauty Stays in Your Memory."</blockquote>
+            <ul class="brand-values">
+              <li>Premium formulation</li>
+              <li>Sustainable packaging</li>
+              <li>Made with attention to detail</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-inner">
+          <div>
+            <h2>Contact</h2>
+            <p class="muted">For wholesale, press, or custom orders — reach out to us.</p>
+            <address style="font-style: normal;">
+              <strong>Email</strong>: <a href="mailto:hello@kudanbrand.com">hello@kudanbrand.com</a><br>
+              <strong>Phone</strong>: <a href="tel:+6285694787957">0856 9478 7957</a><br>
+              <strong>TikTok</strong>: <a href="https://www.tiktok.com/@kudanbrand" target="_blank">@kudanbrand</a><br>
+              <strong>Instagram</strong>: <a href="https://www.instagram.com/kudanbrand" target="_blank">kudanbrand</a><br>
+            </address>
+          </div>
+          <form id="contactForm" class="contact-form" novalidate>
+            <label>
+              Name
+              <input type="text" name="name" required>
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required>
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p id="formMsg" class="form-msg" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Kudan — All rights reserved.</p>
+      <div class="social">
+        <a href="https://instagram.com/kudanbrand" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+          <img src="Round_Instagram_Logo_Photos_Social_Media-removebg-preview.png" alt="Instagram" style="width:28px;height:28px;vertical-align:middle;border-radius:6px;margin-right:6px;" />
+        </a>
+        <a href="https://www.tiktok.com/@kudanbrand" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
+          <img src="3f71f0540e437644e4894f3f0743a45c-removebg-preview.png" alt="TikTok" style="width:28px;height:28px;vertical-align:middle;border-radius:6px;margin-right:6px;" />
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
